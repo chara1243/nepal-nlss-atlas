@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nepal Living Standards Atlas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/banner.svg" alt="Nepal Living Standards Atlas">
+    <nav><a href="#question">Question</a><a href="#data">Data</a><a href="#charts">Charts</a>
+      <a href="#maps">Maps</a><a href="#limits">Limitations</a><a href="#author">Author</a></nav>
+  </header>
+  <main>
+    <section id="question"><h2>Research question</h2>
+      <p>How do poverty and living conditions differ across Nepal’s provinces, districts and local levels?</p></section>
+
+    <section id="data"><h2>Data used</h2><ul>
+      <li>Nepal Living Standards Survey IV (2022/23): province values</li>
+      <li>Municipal poverty estimates for 753 local levels: district and local values</li>
+    </ul></section>
+
+    <section id="charts"><h2>Charts</h2>
+      <p id="error" role="alert" hidden></p>
+      <h3>Province comparison (NLSS IV)</h3>
+      <label>Indicator <select id="indicator"></select></label>
+      <p id="note" class="note"></p>
+      <div id="provinceChart"></div>
+
+      <h3>District poverty rate</h3>
+      <label>Province <select id="province"></select></label>
+      <div id="districtChart"></div>
+
+      <h3>Local-level poverty rate</h3>
+      <label>District <select id="district"></select></label>
+      <div id="localChart"></div>
+
+      <h3>Link with poverty across 7 provinces</h3>
+      <p class="note">Spearman rank correlation. Exploratory only: 7 points, and correlation is not cause.</p>
+      <div class="scroll"><table id="corr"></table></div>
+      <p><a href="data/province.csv" download>Province CSV</a> · <a href="data/district.csv" download>District CSV</a> ·
+         <a href="data/municipality.csv" download>Local-level CSV</a></p>
+    </section>
+
+    <section id="maps"><h2>Maps</h2>
+      <!-- MAP 1: upload your file as images/map1.png -->
+      <figure><img src="images/map1.png" alt="Map 1">
+        <p class="slot">Map 1 space. Upload images/map1.png</p>
+        <figcaption>Map 1: write your title and source here</figcaption></figure>
+      <!-- MAP 2: upload your file as images/map2.png -->
+      <figure><img src="images/map2.png" alt="Map 2">
+        <p class="slot">Map 2 space. Upload images/map2.png</p>
+        <figcaption>Map 2: write your title and source here</figcaption></figure>
+    </section>
+
+    <section id="limits"><h2>Limitations</h2><ul>
+      <li>One survey period, so no time series or trend is shown.</li>
+      <li>NLSS indicators are available here by province only.</li>
+      <li>Municipal estimates give different totals from NLSS IV and should not be mixed with it.</li>
+      <li>Margins of error are not shown, so small differences may not be real.</li>
+      <li>Missing values are shown as “No data”.</li>
+    </ul></section>
+
+    <section id="author"><h2>Author</h2>
+      <p>Charan Bhattarai · <a href="https://github.com/YOUR-USERNAME">GitHub</a></p></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
