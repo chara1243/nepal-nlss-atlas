@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <rect width="800" height="200" fill="#12324a"/>
+  <circle cx="680" cy="55" r="28" fill="#ffd166">
+    <animate attributeName="r" values="25;34;25" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <path fill="#3d5a80" d="M0 200 L120 90 L220 150 L360 40 L500 160 L640 90 L800 180 V200 Z"/>
+  <path fill="#0f8b8d" d="M0 200 Q200 110 400 170 T800 150 V200 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 200 Q200 110 400 170 T800 150 V200 Z;M0 200 Q200 160 400 130 T800 180 V200 Z;M0 200 Q200 110 400 170 T800 150 V200 Z"/>
+  </path>
+</svg>
