@@ -1,0 +1,25 @@
+key,title,unit,table
+poverty_rate,Poverty rate (population below poverty line),%,3.4
+hh_size,Average household size,persons,3.5
+pop_0_14,Population aged 0-14 years,%,3.1
+pop_65plus,Population aged 65 years and above,%,3.1
+female_head,Female-headed households,%,3.6
+walls_cement,Households with cement-bonded brick/stone walls,%,4.2
+roof_concrete,Households with concrete/cement roof,%,4.3
+water_piped,Households with piped water (in or outside house),%,4.7
+electricity,Households with electricity,%,4.8
+internet,Households with internet,%,4.8
+toilet,Households with a toilet,%,4.8
+fuel_firewood,Households cooking mainly with firewood,%,4.10
+fuel_lpg,Households cooking mainly with LPG,%,4.10
+literacy_total,"Literacy rate, population 5+ years",%,6.1
+literacy_female,"Female literacy rate, 5+ years",%,6.1
+nar_secondary,"Net attendance rate, secondary level",%,6.11
+chronic_illness,Population reporting chronic illness,%,7.1
+acute_illness,Population reporting acute illness,%,7.5
+migrant,Migrant population,%,8.1
+absentee,Absentees as share of total population,%,9.1
+agri_hh,Agricultural households,%,10.1
+own_land,Households with owned agricultural land,%,10.5
+goats,Agricultural households keeping goats,%,10.14
+fertiliser,Agricultural households using fertiliser,%,10.16

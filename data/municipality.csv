@@ -1,0 +1,754 @@
+province,district,name,households,population,poor,poverty_rate
+Koshi,Taplejung,Phaktanlung Rural Municipality,2832,11791,2843.54,24.12
+Koshi,Taplejung,Mikwakhola Rural Municipality,1845,7964,1822.6600000000003,22.89
+Koshi,Taplejung,Meringden Rural Municipality,2662,11838,2918.59,24.65
+Koshi,Taplejung,Maiwakhola Rural Municipality,2249,10213,2603.67,25.49
+Koshi,Taplejung,Aatharai Tribeni Rural Municipality,2854,12296,2513.16,20.44
+Koshi,Taplejung,Phungling Urban Municipality,6898,28449,6555.14,23.04
+Koshi,Taplejung,Pathivara Yangwarak Rural Municipality,2705,11806,2333.39,19.76
+Koshi,Taplejung,Sirijanga Rural Municipality,3255,14114,2940.2499999999995,20.83
+Koshi,Taplejung,Sidingba Rural Municipality,2476,10979,2191.45,19.96
+Koshi,Sankhuwasabha,Bhotkhola Rural Municipality,1684,6438,1706.62,26.51
+Koshi,Sankhuwasabha,Makalu Rural Municipality,3476,13424,3365.02,25.07
+Koshi,Sankhuwasabha,Silichong Rural Municipality,2489,10295,2672.2499999999995,25.96
+Koshi,Sankhuwasabha,Chichila Rural Municipality,1664,6577,1404.5,21.35
+Koshi,Sankhuwasabha,Sabhapokhari Rural Municipality,2507,9970,1918.0200000000002,19.24
+Koshi,Sankhuwasabha,Khandabari Urban Municipality,9309,35565,11593.42,32.6
+Koshi,Sankhuwasabha,Panchakhapan Urban Municipality,4000,16348,5563.38,34.03
+Koshi,Sankhuwasabha,Chainapur Urban Municipality,6648,26799,5225.889999999999,19.5
+Koshi,Sankhuwasabha,Madi Urban Municipality,3281,13273,4053.53,30.54
+Koshi,Sankhuwasabha,Dharmadevi Urban Municipality,4059,16053,5051.04,31.46
+Koshi,Solukhumbu,Khumbu Pasanglhamu Rural Municipality,2489,8720,383.33000000000004,4.4
+Koshi,Solukhumbu,Mahakulung Rural Municipality,2912,11847,2668.9,22.53
+Koshi,Solukhumbu,Sotang Rural Municipality,2296,9025,1646.89,18.25
+Koshi,Solukhumbu,Mapya Dudhkoshi Rural Municipality,3140,12648,1862.9299999999998,14.73
+Koshi,Solukhumbu,Thulung Dudhkoshi Rural Municipality,4624,18354,4109.78,22.39
+Koshi,Solukhumbu,Necha Salyan Rural Municipality,2783,11381,2425.5299999999997,21.31
+Koshi,Solukhumbu,Solu Dhudhakunda Urban Municipality,6744,25678,9325.82,36.32
+Koshi,Solukhumbu,Likhu Pike Rural Municipality,1251,5334,1042.72,19.55
+Koshi,Okhaldhunga,Chishankhu Gadhi Rural Municipality,3305,13844,2568.48,18.55
+Koshi,Okhaldhunga,Siddhicharan Urban Municipality,7126,27351,9732.210000000001,35.58
+Koshi,Okhaldhunga,Molung Rural Municipality,4069,16440,4063.78,24.72
+Koshi,Okhaldhunga,Khiji Demba Rural Municipality,3438,15559,3553.54,22.84
+Koshi,Okhaldhunga,Likhu Rural Municipality,3161,12104,2475.35,20.45
+Koshi,Okhaldhunga,Champadevi Rural Municipality,4034,16311,5349.21,32.8
+Koshi,Okhaldhunga,Sunkoshi Rural Municipality,4368,17783,4052.0499999999997,22.79
+Koshi,Okhaldhunga,Manebhanjyang Rural Municipality,4785,19597,2940.46,15.0
+Koshi,Khotang,Kepilasgadhi Rural Municipality,3318,13231,2924.06,22.1
+Koshi,Khotang,Aiselukharka Rural Municipality,3355,13217,1598.4800000000002,12.09
+Koshi,Khotang,Rawa Besi Rural Municipality,2715,11199,2219.9799999999996,19.82
+Koshi,Khotang,Halesi Tuwachung Urban Municipality,6035,27078,13509.809999999998,49.89
+Koshi,Khotang,Diktel Rupakot Majhuwagadhi Urban Municipality,10767,43008,13763.99,32.0
+Koshi,Khotang,Sakela Rural Municipality,2299,9623,2001.3100000000002,20.8
+Koshi,Khotang,Diprung Chuichumma Rural Municipality,3801,16305,2460.04,15.09
+Koshi,Khotang,Khotehang Rural Municipality,4115,16846,3361.2000000000003,19.95
+Koshi,Khotang,Jante Dhunga Rural Municipality,2747,12016,2919.48,24.3
+Koshi,Khotang,Baraha Pokhari Rural Municipality,2568,11397,2758.8700000000003,24.21
+Koshi,Bhojpur,Shadananda Urban Municipality,7311,29342,11866.7,40.44
+Koshi,Bhojpur,Salpa Silichho Rural Municipality,2998,12284,2655.71,21.62
+Koshi,Bhojpur,Temkemaiyum Rural Municipality,3854,15464,2913.19,18.84
+Koshi,Bhojpur,Bhojpur Urban Municipality,6744,26007,5904.25,22.7
+Koshi,Bhojpur,Arun Rural Municipality,3538,14591,2677.58,18.35
+Koshi,Bhojpur,Pauwa Dunma Rural Municipality,2913,12107,3039.9599999999996,25.11
+Koshi,Bhojpur,Ramprasad Rai Rural Municipality,3709,15673,3310.5499999999997,21.12
+Koshi,Bhojpur,Hatuwagadhi Rural Municipality,4034,16175,1957.57,12.1
+Koshi,Bhojpur,Aamchowk Rural Municipality,3479,14968,3110.58,20.78
+Koshi,Dhankuta,Mahalaxmi Urban Municipality,5412,22182,6242.93,28.14
+Koshi,Dhankuta,Pakhribas Urban Municipality,4844,19104,3585.5000000000005,18.77
+Koshi,Dhankuta,Chhathar Jorpati Rural Municipality,4148,16456,3298.63,20.05
+Koshi,Dhankuta,Dhankuta Urban Municipality,9637,35983,6646.33,18.47
+Koshi,Dhankuta,Shahidbhumi Rural Municipality,4090,17767,2702.56,15.21
+Koshi,Dhankuta,Sangurigadhi Rural Municipality,5005,19561,1362.34,6.96
+Koshi,Dhankuta,Chaubise Rural Municipality,4480,17677,2013.77,11.39
+Koshi,Terhathum,Aatharai Rural Municipality,4373,18156,2406.77,13.26
+Koshi,Terhathum,Phedap Rural Municipality,3662,15169,2753.28,18.15
+Koshi,Terhathum,Menchhayayem Rural Municipality,1703,6678,1273.51,19.07
+Koshi,Terhathum,Myanglung Urban Municipality,4872,18750,4815.05,25.68
+Koshi,Terhathum,Laligurans Urban Municipality,3759,15329,4316.2,28.16
+Koshi,Terhathum,Chhathar Rural Municipality,3476,14197,2403.5,16.93
+Koshi,Panchthar,Yangbarak Rural Municipality,3956,16821,2760.65,16.41
+Koshi,Panchthar,Hilihan Rural Municipality,4588,19085,2601.5499999999997,13.63
+Koshi,Panchthar,Falelung Rural Municipality,4915,20361,1698.77,8.34
+Koshi,Panchthar,Phidim Urban Municipality,12336,48495,11190.119999999999,23.07
+Koshi,Panchthar,Falgunanda Rural Municipality,5278,21289,3055.6600000000003,14.35
+Koshi,Panchthar,Kummayak Rural Municipality,3158,12746,1676.29,13.15
+Koshi,Panchthar,Tumbewa Rural Municipality,2747,11189,2162.73,19.33
+Koshi,Panchthar,Miklajung Rural Municipality,5459,21061,3713.0600000000004,17.63
+Koshi,Ilam,Mai Jogmai Rural Municipality,4942,19131,2132.2,11.15
+Koshi,Ilam,Sandakpur Rural Municipality,4013,15444,1790.53,11.59
+Koshi,Ilam,Illam Urban Municipality,12952,50085,14185.109999999999,28.32
+Koshi,Ilam,Deumai Urban Municipality,7686,30969,8070.5199999999995,26.06
+Koshi,Ilam,Fakfokathum Rural Municipality,4898,19706,2896.8,14.7
+Koshi,Ilam,Mangsebung Rural Municipality,3889,16810,2427.78,14.44
+Koshi,Ilam,Chulachuli Rural Municipality,5613,23157,991.8899999999999,4.28
+Koshi,Ilam,Mai Urban Municipality,7939,30732,4540.36,14.77
+Koshi,Ilam,Suryodaya Urban Municipality,14032,54727,11026.15,20.15
+Koshi,Ilam,Rong Rural Municipality,4537,17367,1831.28,10.54
+Koshi,Jhapa,Mechinagar Urban Municipality,32695,133073,21888.56,16.45
+Koshi,Jhapa,Buddhashanti Rural Municipality,13285,53010,1609.4099999999999,3.04
+Koshi,Jhapa,Arjundhara Urban Municipality,20935,84018,5879.369999999999,7.0
+Koshi,Jhapa,Kankai Urban Municipality,13169,53148,6920.780000000001,13.02
+Koshi,Jhapa,Shivasatakshi Urban Municipality,18253,74077,11005.91,14.86
+Koshi,Jhapa,Kamal Rural Municipality,13165,53894,1951.83,3.62
+Koshi,Jhapa,Damak Urban Municipality,27569,107227,6460.5599999999995,6.03
+Koshi,Jhapa,Gauradaha Urban Municipality,14846,60451,6385.2300000000005,10.56
+Koshi,Jhapa,Gauriganj Rural Municipality,8547,35506,7818.7,22.02
+Koshi,Jhapa,Jhapa Rural Municipality,8515,39302,6201.87,15.78
+Koshi,Jhapa,Barhadashi Rural Municipality,9035,37946,1632.7099999999998,4.3
+Koshi,Jhapa,Birtamod Urban Municipality,29852,116192,8662.42,7.46
+Koshi,Jhapa,Haldibari Rural Municipality,7878,32722,1175.63,3.59
+Koshi,Jhapa,Bhadrapur Urban Municipality,17329,70913,6739.45,9.5
+Koshi,Jhapa,Kachanakawal Rural Municipality,9946,41317,4356.46,10.54
+Koshi,Morang,Miklajung Rural Municipality,8309,33167,2839.68,8.56
+Koshi,Morang,Letang Urban Municipality,9357,38152,7190.9,18.85
+Koshi,Morang,Kerabari Rural Municipality,8573,34504,716.21,2.08
+Koshi,Morang,Sundarharaicha Urban Municipality,29826,120213,14523.59,12.08
+Koshi,Morang,Belbari Urban Municipality,20459,81771,8988.59,10.99
+Koshi,Morang,Kanepokhari Rural Municipality,10663,43193,5043.43,11.68
+Koshi,Morang,Pathari Shanishchare Urban Municipality,17980,72451,11860.43,16.37
+Koshi,Morang,Urlabari Urban Municipality,17650,70908,8093.01,11.41
+Koshi,Morang,Ratuwamai Urban Municipality,14508,61139,16438.81,26.89
+Koshi,Morang,Sunwarshi Urban Municipality,12684,56034,12938.039999999999,23.09
+Koshi,Morang,Rangeli Urban Municipality,13206,57494,16721.82,29.08
+Koshi,Morang,Gramthan Rural Municipality,9377,36024,3202.62,8.89
+Koshi,Morang,Budhiganga Rural Municipality,12360,51497,5366.219999999999,10.42
+Koshi,Morang,Biratnagar Metropolitian City,56919,243927,31089.279999999995,12.75
+Koshi,Morang,Katahari Rural Municipality,10495,48510,7538.68,15.54
+Koshi,Morang,Dhanapalthan Rural Municipality,9925,45348,5247.87,11.57
+Koshi,Morang,Jahada Rural Municipality,9869,47639,12597.72,26.44
+Koshi,Sunsari,Dharan Sub-Metropolitian City,42396,166531,7889.59,4.74
+Koshi,Sunsari,Barahachhetra Urban Municipality,21827,91087,17911.79,19.66
+Koshi,Sunsari,Koshi Rural Municipality,9169,48804,10799.44,22.13
+Koshi,Sunsari,Bhokraha Narsingh Rural Municipality,8932,49280,10051.36,20.4
+Koshi,Sunsari,Ramdhuni Urban Municipality,15644,63452,12153.67,19.15
+Koshi,Sunsari,Itahari Sub-Metropolitian City,50350,197241,13372.6,6.78
+Koshi,Sunsari,Duhabi Urban Municipality,15030,66074,13906.7,21.05
+Koshi,Sunsari,Gadhi Rural Municipality,8565,38739,5350.780000000001,13.81
+Koshi,Sunsari,Inaruwa Urban Municipality,16029,74914,19717.95,26.32
+Koshi,Sunsari,Harinagar Rural Municipality,8738,49845,11751.720000000001,23.58
+Koshi,Sunsari,Dewangunj Rural Municipality,7805,39030,6234.9800000000005,15.97
+Koshi,Sunsari,Barju Rural Municipality,7922,36249,7449.8,20.55
+Koshi,Udayapur,Belaka Urban Municipality,12158,51043,13389.68,26.23
+Koshi,Udayapur,Chaudandigadhi Urban Municipality,12703,53631,13817.5,25.76
+Koshi,Udayapur,Triyuga Urban Municipality,25623,102725,13509.359999999999,13.15
+Koshi,Udayapur,Rautamai Rural Municipality,4572,20324,7805.599999999999,38.41
+Koshi,Udayapur,Limchungbung Rural Municipality,2227,9689,2399.3999999999996,24.76
+Koshi,Udayapur,Tapli Rural Municipality,2862,13344,3713.82,27.83
+Koshi,Udayapur,Katari Urban Municipality,14106,59507,21554.38,36.22
+Koshi,Udayapur,Udayapurgadhi Rural Municipality,6800,28926,6055.929999999999,20.94
+Madhesh,Saptari,Saptakoshi Urban Municipality,5218,23510,5444.679999999999,23.16
+Madhesh,Saptari,Kanchanrup Urban Municipality,12534,58462,15268.88,26.12
+Madhesh,Saptari,Agnisair Krishna Sabaran Rural Municipality,6581,31634,7964.789999999999,25.18
+Madhesh,Saptari,Rupani Rural Municipality,6324,29877,7724.1,25.85
+Madhesh,Saptari,Shambhunath Urban Municipality,8678,39626,11691.37,29.5
+Madhesh,Saptari,Khadak Urban Municipality,11069,52778,15237.32,28.87
+Madhesh,Saptari,Surunga Urban Municipality,10487,49460,10097.19,20.41
+Madhesh,Saptari,Balan-Bihul Rural Municipality,4948,23527,6670.11,28.35
+Madhesh,Saptari,Bode Barsain Urban Municipality,9722,46017,12199.49,26.51
+Madhesh,Saptari,Dakneshwori Urban Municipality,10002,47739,11026.32,23.1
+Madhesh,Saptari,Rajgadh Rural Municipality,6675,32462,9492.94,29.24
+Madhesh,Saptari,Bishnupur Rural Municipality,5465,27703,8233.79,29.72
+Madhesh,Saptari,Rajbiraj Urban Municipality,14133,70803,10484.210000000001,14.81
+Madhesh,Saptari,Mahadewa Rural Municipality,6279,30315,10719.09,35.36
+Madhesh,Saptari,Tirahut Rural Municipality,5116,24034,5645.59,23.49
+Madhesh,Saptari,Hanumannagar Kankalini Urban Municipality,10644,52792,13425.64,25.43
+Madhesh,Saptari,Tilathi Koiladi Rural Municipality,6768,33658,9292.92,27.61
+Madhesh,Saptari,Chhinnamasta Rural Municipality,6170,29946,6079.35,20.3
+Madhesh,Siraha,Lahan Urban Municipality,20576,102029,21174.34,20.75
+Madhesh,Siraha,Dhangadhimai Urban Municipality,10842,53355,15522.420000000002,29.09
+Madhesh,Siraha,Golbazar Urban Municipality,13133,63885,14829.34,23.21
+Madhesh,Siraha,Mirchaiya Urban Municipality,12250,59425,12764.66,21.48
+Madhesh,Siraha,Karjanha Urban Municipality,8288,38554,8895.449999999999,23.07
+Madhesh,Siraha,Kalyanpur Urban Municipality,11835,58872,12303.47,20.9
+Madhesh,Siraha,Naraha Rural Municipality,4373,22760,5870.250000000001,25.79
+Madhesh,Siraha,Bishnupur Rural Municipality,4566,22781,5563.28,24.42
+Madhesh,Siraha,Arnama Rural Municipality,5179,27899,6185.64,22.17
+Madhesh,Siraha,Sukhipur Urban Municipality,8321,42033,6395.400000000001,15.22
+Madhesh,Siraha,Laxmipur Patari Rural Municipality,6044,31118,7334.24,23.57
+Madhesh,Siraha,Sakhuwa Nankarkatti Rural Municipality,4236,20844,3975.91,19.07
+Madhesh,Siraha,Bhagawanpur Rural Municipality,4606,23380,6613.759999999999,28.29
+Madhesh,Siraha,Nawarajpur Rural Municipality,4226,20788,5621.650000000001,27.04
+Madhesh,Siraha,Bariyarpatti Rural Municipality,5686,29712,5939.1,19.99
+Madhesh,Siraha,Aurahi Rural Municipality,5469,26478,5515.26,20.83
+Madhesh,Siraha,Siraha Urban Municipality,18916,95406,20040.149999999998,21.01
+Madhesh,Dhanusha,Ganeshman Charnath Urban Municipality,9167,44082,7935.18,18.0
+Madhesh,Dhanusha,Dhanushadham Urban Municipality,10588,52024,9753.49,18.75
+Madhesh,Dhanusha,Mithila Urban Municipality,10656,48676,7417.54,15.24
+Madhesh,Dhanusha,Bateshwor Rural Municipality,4647,21742,4456.700000000001,20.5
+Madhesh,Dhanusha,Chhireshwornath Urban Municipality,10733,51075,8917.61,17.46
+Madhesh,Dhanusha,Laxminiya Rural Municipality,6301,31881,5631.75,17.66
+Madhesh,Dhanusha,Mithila Bihari Urban Municipality,7654,38273,6893.2699999999995,18.01
+Madhesh,Dhanusha,Hansapur Urban Municipality,8890,44949,11367.089999999998,25.29
+Madhesh,Dhanusha,Sabaila Urban Municipality,12340,62282,25365.149999999998,40.73
+Madhesh,Dhanusha,Shahidnagar Urban Municipality,11124,53812,13752.29,25.56
+Madhesh,Dhanusha,Kamala Urban Municipality,8979,44597,14406.34,32.3
+Madhesh,Dhanusha,Janak Nandini Rural Municipality,5379,27146,5718.9800000000005,21.07
+Madhesh,Dhanusha,Bideha Urban Municipality,7670,37694,9003.65,23.89
+Madhesh,Dhanusha,Aurahi Rural Municipality,4792,24047,3579.34,14.88
+Madhesh,Dhanusha,Janakpurdham Sub-Metropolitian City,40408,194550,16103.66,8.28
+Madhesh,Dhanusha,Dhanauji Rural Municipality,4408,21942,5407.73,24.65
+Madhesh,Dhanusha,Nagarain Urban Municipality,7921,38037,10065.97,26.46
+Madhesh,Dhanusha,Mukhiyapatti Musaharmiya Rural Municipality,5431,28208,3775.0199999999995,13.38
+Madhesh,Mahottari,Bardibas Urban Municipality,16823,74357,10607.369999999999,14.27
+Madhesh,Mahottari,Gaushala Urban Municipality,14446,72481,18405.5,25.39
+Madhesh,Mahottari,Sonama Rural Municipality,7602,43082,10773.969999999998,25.01
+Madhesh,Mahottari,Aurahi Urban Municipality,7041,37355,7836.03,20.98
+Madhesh,Mahottari,Bhangaha Urban Municipality,10914,55351,9971.710000000001,18.02
+Madhesh,Mahottari,Loharpatti Urban Municipality,9133,45773,10116.23,22.1
+Madhesh,Mahottari,Balawa Urban Municipality,9437,49473,11596.09,23.44
+Madhesh,Mahottari,Ram Gopalpur Urban Municipality,6606,36201,7187.819999999999,19.86
+Madhesh,Mahottari,Samsi Rural Municipality,6815,38585,10551.46,27.35
+Madhesh,Mahottari,Manara Shisawa Urban Municipality,10050,52191,14059.739999999998,26.94
+Madhesh,Mahottari,Ekadara Rural Municipality,5938,31770,6211.6900000000005,19.55
+Madhesh,Mahottari,Mahottari Rural Municipality,5687,28807,5177.78,17.97
+Madhesh,Mahottari,Pipara Rural Municipality,8302,40535,7681.45,18.95
+Madhesh,Mahottari,Matihani Urban Municipality,6709,36136,7303.51,20.21
+Madhesh,Mahottari,Jaleshwor Urban Municipality,12380,63802,17108.86,26.82
+Madhesh,Sarlahi,Lalbandi Urban Municipality,14873,66419,9432.84,14.2
+Madhesh,Sarlahi,Hariwan Urban Municipality,10739,49984,5818.7699999999995,11.64
+Madhesh,Sarlahi,Bagmati Urban Municipality,10768,47106,8651.410000000002,18.37
+Madhesh,Sarlahi,Barahathawa Urban Municipality,15342,81114,14462.640000000001,17.83
+Madhesh,Sarlahi,Haripur Urban Municipality,8350,43233,9169.76,21.21
+Madhesh,Sarlahi,Ishworpur Urban Municipality,13521,68377,14758.34,21.58
+Madhesh,Sarlahi,Haripurwa Urban Municipality,7139,38710,10441.329999999998,26.97
+Madhesh,Sarlahi,Parsa Rural Municipality,4487,24005,5860.63,24.41
+Madhesh,Sarlahi,Brahmapuri Rural Municipality,5939,31378,8737.87,27.85
+Madhesh,Sarlahi,Chandranagar Rural Municipality,6713,36908,10971.960000000001,29.73
+Madhesh,Sarlahi,Kabilashi Urban Municipality,8130,44204,11073.26,25.05
+Madhesh,Sarlahi,Chakraghatta Rural Municipality,5039,29550,8466.22,28.65
+Madhesh,Sarlahi,Basbariya Rural Municipality,4586,25905,6730.6,25.98
+Madhesh,Sarlahi,Dhanakaul Rural Municipality,5112,27974,8801.300000000001,31.46
+Madhesh,Sarlahi,Ramnagar Rural Municipality,5377,31366,7289.43,23.24
+Madhesh,Sarlahi,Balara Urban Municipality,8622,47912,15687.500000000002,32.74
+Madhesh,Sarlahi,Godaita Urban Municipality,9303,54270,13699.409999999998,25.24
+Madhesh,Sarlahi,Bishnu Rural Municipality,5272,28570,7029.79,24.61
+Madhesh,Sarlahi,Kaudena Rural Municipality,5476,28702,6765.9,23.57
+Madhesh,Sarlahi,Malangawa Urban Municipality,10033,54550,7086.98,12.99
+Madhesh,Rautahat,Chandrapur Urban Municipality,16820,81807,16894.29,20.65
+Madhesh,Rautahat,Gujara Urban Municipality,9575,54033,18623.12,34.47
+Madhesh,Rautahat,Phatuwa Bijayapur Urban Municipality,7354,42218,11215.0,26.56
+Madhesh,Rautahat,Katahariya Urban Municipality,7642,45821,12680.63,27.67
+Madhesh,Rautahat,Brindaban Urban Municipality,8142,49742,12046.15,24.22
+Madhesh,Rautahat,Gadhimai Urban Municipality,7787,49135,13282.97,27.03
+Madhesh,Rautahat,Madhav Narayan Urban Municipality,7020,40894,11683.95,28.57
+Madhesh,Rautahat,Garuda Urban Municipality,9862,60857,12705.27,20.88
+Madhesh,Rautahat,Dewahi Gonahi Urban Municipality,6222,38690,5747.16,14.85
+Madhesh,Rautahat,Maulapur Urban Municipality,5268,32325,7679.75,23.76
+Madhesh,Rautahat,Boudhimai Urban Municipality,6078,39325,11960.29,30.41
+Madhesh,Rautahat,Paroha Urban Municipality,7024,45702,11940.960000000001,26.13
+Madhesh,Rautahat,Rajpur Urban Municipality,8078,54083,16613.28,30.72
+Madhesh,Rautahat,Yamunamai Rural Municipality,4711,28414,7135.8099999999995,25.11
+Madhesh,Rautahat,Durga Bhagawati Rural Municipality,4124,22864,4729.59,20.69
+Madhesh,Rautahat,Rajdevi Urban Municipality,6146,35658,9470.01,26.56
+Madhesh,Rautahat,Gaur Urban Municipality,7235,39846,4295.72,10.78
+Madhesh,Rautahat,Ishanath Urban Municipality,7937,51855,14860.900000000001,28.66
+Madhesh,Bara,Nijagadh Urban Municipality,8424,37687,5751.71,15.26
+Madhesh,Bara,Kolhabi Urban Municipality,10561,51182,12144.84,23.73
+Madhesh,Bara,Jitpur Simara Sub-Metropolitian City,25650,127307,20475.149999999998,16.08
+Madhesh,Bara,Parawanipur Rural Municipality,3971,24740,3229.63,13.05
+Madhesh,Bara,Prasauni Rural Municipality,3968,25414,5460.21,21.49
+Madhesh,Bara,Bishrampur Rural Municipality,3886,24892,5799.47,23.3
+Madhesh,Bara,Pheta Rural Municipality,4202,28395,5873.88,20.69
+Madhesh,Bara,Kalaiya Sub-Metropolitian City,22124,136219,33937.9,24.91
+Madhesh,Bara,Karaiyamai Rural Municipality,5051,29165,4652.01,15.95
+Madhesh,Bara,Baragadhi Rural Municipality,4940,29555,6836.7,23.13
+Madhesh,Bara,Aadarsha Kotwal Rural Municipality,4888,31364,8276.57,26.39
+Madhesh,Bara,Simroungadh Urban Municipality,8531,54878,12359.220000000001,22.52
+Madhesh,Bara,Pacharauta Urban Municipality,6167,40524,11943.24,29.47
+Madhesh,Bara,Mahagadhimai Urban Municipality,9760,59423,14442.46,24.3
+Madhesh,Bara,Devtal Rural Municipality,3980,25361,5489.96,21.65
+Madhesh,Bara,Subarna Rural Municipality,5073,35141,9794.38,27.87
+Madhesh,Parsa,Thori Rural Municipality,4452,17219,3250.73,18.88
+Madhesh,Parsa,Jirabhawani Rural Municipality,4871,22677,5021.509999999999,22.14
+Madhesh,Parsa,Jagarnathpur Rural Municipality,5582,32649,8500.1,26.03
+Madhesh,Parsa,Paterwa Sugauli Rural Municipality,4753,25498,3841.22,15.06
+Madhesh,Parsa,Sakhuwa Prasauni Rural Municipality,6295,35399,10441.720000000001,29.5
+Madhesh,Parsa,Parsagadhi Urban Municipality,7632,41569,10402.05,25.02
+Madhesh,Parsa,Birgunj Metropolitian City,47114,272382,27645.08,10.15
+Madhesh,Parsa,Bahudarmai Urban Municipality,6957,43478,8748.51,20.12
+Madhesh,Parsa,Pokhariya Urban Municipality,6076,37675,9555.550000000001,25.36
+Madhesh,Parsa,Kalikamai Rural Municipality,3697,23480,5380.37,22.91
+Madhesh,Parsa,Dhobini Rural Municipality,3499,22606,6857.01,30.33
+Madhesh,Parsa,Chhipaharmai Rural Municipality,4662,29079,5829.02,20.05
+Madhesh,Parsa,Pakaha Mainpur Rural Municipality,3530,22585,5530.080000000001,24.49
+Madhesh,Parsa,Bindabasini Rural Municipality,3892,24991,6179.98,24.73
+Bagmati,Dolakha,Gaurishankar Rural Municipality,4399,15995,1663.49,10.4
+Bagmati,Dolakha,Bigu Rural Municipality,4747,16490,4366.7699999999995,26.48
+Bagmati,Dolakha,Kalinchowk Rural Municipality,6151,21097,6578.450000000001,31.18
+Bagmati,Dolakha,Baiteshwor Rural Municipality,5373,17896,1577.2200000000003,8.81
+Bagmati,Dolakha,Jiri Urban Municipality,4244,16109,2995.9,18.6
+Bagmati,Dolakha,Tamakoshi Rural Municipality,4485,15163,2045.29,13.49
+Bagmati,Dolakha,Melung Rural Municipality,4796,15893,4657.759999999999,29.31
+Bagmati,Dolakha,Shailung Rural Municipality,5134,17923,2098.38,11.71
+Bagmati,Dolakha,Bhimeshwor Urban Municipality,10164,34712,5272.01,15.19
+Bagmati,Sindhupalchok,Bhotekoshi Rural Municipality,3731,14317,2474.19,17.28
+Bagmati,Sindhupalchok,Jugal Rural Municipality,4528,18303,6036.84,32.98
+Bagmati,Sindhupalchok,Panchpokhari Thangpal Rural Municipality,5914,20997,4779.83,22.76
+Bagmati,Sindhupalchok,Helambu Rural Municipality,4690,17497,3115.92,17.81
+Bagmati,Sindhupalchok,Melanchi Urban Municipality,11180,41063,12890.210000000001,31.39
+Bagmati,Sindhupalchok,Indrawoti Rural Municipality,6780,25365,5074.74,20.01
+Bagmati,Sindhupalchok,Choutara Sangachowkgadhi Urban Municipality,11590,42668,8849.16,20.74
+Bagmati,Sindhupalchok,Balephi Rural Municipality,4829,17085,1391.12,8.14
+Bagmati,Sindhupalchok,Bahrabise Urban Municipality,6655,24109,8364.61,34.69
+Bagmati,Sindhupalchok,Tripurasundari Rural Municipality,3651,12014,3196.48,26.61
+Bagmati,Sindhupalchok,Lisankhu Pakhar Rural Municipality,3697,11750,1994.4800000000002,16.97
+Bagmati,Sindhupalchok,Sunkoshi Rural Municipality,4451,15176,1792.7,11.81
+Bagmati,Rasuwa,Gosaikunda Rural Municipality,2038,7788,1271.0699999999997,16.32
+Bagmati,Rasuwa,Aamachhodingmo Rural Municipality,1664,6673,1928.8000000000002,28.9
+Bagmati,Rasuwa,Uttargaya Rural Municipality,2188,8555,754.8700000000001,8.82
+Bagmati,Rasuwa,Shuva Kalika Rural Municipality,2447,10115,1455.47,14.39
+Bagmati,Rasuwa,Naukunda Rural Municipality,2794,12344,3311.52,26.83
+Bagmati,Dhading,Rubi Valley Rural Municipality,2649,10781,4077.06,37.82
+Bagmati,Dhading,Khaniyabas Rural Municipality,2685,10287,2913.33,28.32
+Bagmati,Dhading,Ganga Jamuna Rural Municipality,5264,19265,2864.0099999999998,14.87
+Bagmati,Dhading,Tripurasundari Rural Municipality,5947,21937,1547.97,7.06
+Bagmati,Dhading,Netrawati Dabjong Rural Municipality,3263,11310,2221.54,19.64
+Bagmati,Dhading,Nilkhantha Urban Municipality,16391,58828,12037.74,20.46
+Bagmati,Dhading,Jwalamukhi Rural Municipality,6079,21338,7214.0,33.81
+Bagmati,Dhading,Siddhalek Rural Municipality,5836,22214,1666.0200000000002,7.5
+Bagmati,Dhading,Benighat Rorang Rural Municipality,7601,33854,11868.4,35.06
+Bagmati,Dhading,Gajuri Rural Municipality,6838,28629,3530.57,12.33
+Bagmati,Dhading,Galchhi Rural Municipality,5975,23733,2967.08,12.5
+Bagmati,Dhading,Thakre Rural Municipality,7847,32374,4494.87,13.88
+Bagmati,Dhading,Dhunibenshi Urban Municipality,7246,29149,4009.8599999999997,13.76
+Bagmati,Nuwakot,Dupcheshwor Rural Municipality,5141,21005,6324.38,30.11
+Bagmati,Nuwakot,Tadi Rural Municipality,4024,15933,4323.950000000001,27.14
+Bagmati,Nuwakot,Suryagadhi Rural Municipality,3829,14919,4800.85,32.18
+Bagmati,Nuwakot,Bidur Urban Municipality,15234,59227,4720.0599999999995,7.97
+Bagmati,Nuwakot,Kispang Rural Municipality,3929,14235,2932.9300000000003,20.6
+Bagmati,Nuwakot,Myagang Rural Municipality,3969,12668,1266.1900000000003,10.0
+Bagmati,Nuwakot,Tarakeshwor Rural Municipality,3879,14184,2625.67,18.51
+Bagmati,Nuwakot,Belkotgadhi Urban Municipality,9222,35224,11023.509999999998,31.3
+Bagmati,Nuwakot,Likhu Rural Municipality,4582,17728,3476.69,19.61
+Bagmati,Nuwakot,Panchakanya Rural Municipality,3600,13818,746.3699999999999,5.4
+Bagmati,Nuwakot,Shivapuri Rural Municipality,4925,17203,4006.25,23.29
+Bagmati,Nuwakot,Kakani Rural Municipality,6312,24504,3706.7,15.13
+Bagmati,Kathmandu,Shankharapur Urban Municipality,7140,29318,3727.22,12.71
+Bagmati,Kathmandu,Kageshwori Manahara Urban Municipality,33764,130433,12917.680000000002,9.9
+Bagmati,Kathmandu,Gokarneshwor Urban Municipality,39771,149366,17371.45,11.63
+Bagmati,Kathmandu,Budhanilkhantha Urban Municipality,46930,177557,11929.59,6.72
+Bagmati,Kathmandu,Tokha Urban Municipality,37025,133755,13199.41,9.87
+Bagmati,Kathmandu,Tarakeshwor Urban Municipality,41362,151479,17218.21,11.37
+Bagmati,Kathmandu,Nagarjun Urban Municipality,31301,115437,6841.33,5.93
+Bagmati,Kathmandu,Kathmandu Metropolitian City,238966,862400,59218.28999999999,6.87
+Bagmati,Kathmandu,Kirtipur Urban Municipality,24150,81578,8932.04,10.95
+Bagmati,Kathmandu,Chandragiri Urban Municipality,35994,136860,7813.66,5.71
+Bagmati,Kathmandu,Dakshinkali Urban Municipality,6489,26372,3649.8799999999997,13.84
+Bagmati,Bhaktapur,Changunarayan Urban Municipality,21588,88083,9740.91,11.06
+Bagmati,Bhaktapur,Bhaktapur Urban Municipality,18987,79136,8889.59,11.23
+Bagmati,Bhaktapur,Madhyapur Thimi Urban Municipality,31966,119756,12316.55,10.28
+Bagmati,Bhaktapur,Suryabinayak Urban Municipality,35865,140085,14151.49,10.1
+Bagmati,Lalitpur,Mahalaxmi Urban Municipality,32106,123116,11367.97,9.23
+Bagmati,Lalitpur,Lalitpur Metropolitian City,77158,294094,22191.38,7.55
+Bagmati,Lalitpur,Godawari Urban Municipality,24045,97633,22258.8,22.8
+Bagmati,Lalitpur,Konjyosom Rural Municipality,2142,8989,1751.6000000000001,19.49
+Bagmati,Lalitpur,Mahankal Rural Municipality,1939,8122,1436.6100000000001,17.69
+Bagmati,Lalitpur,Bagmati Rural Municipality,2739,11353,2888.6400000000003,25.44
+Bagmati,Kavrepalanchok,Chauri Deurali Rural Municipality,4156,14076,2276.46,16.17
+Bagmati,Kavrepalanchok,Bhumlu Rural Municipality,4518,15678,4255.28,27.14
+Bagmati,Kavrepalanchok,Mandan Deupur Urban Municipality,7924,30381,5971.25,19.65
+Bagmati,Kavrepalanchok,Banepa Urban Municipality,16698,67690,5472.389999999999,8.08
+Bagmati,Kavrepalanchok,Dhulikhel Urban Municipality,8570,33726,2094.23,6.21
+Bagmati,Kavrepalanchok,Panchkhal Urban Municipality,9133,35521,1957.84,5.51
+Bagmati,Kavrepalanchok,Temal Rural Municipality,4869,16957,5351.47,31.56
+Bagmati,Kavrepalanchok,Namobuddha Urban Municipality,7148,26160,7151.49,27.34
+Bagmati,Kavrepalanchok,Panauti Urban Municipality,12806,51504,4723.22,9.17
+Bagmati,Kavrepalanchok,Bethanchowk Rural Municipality,3861,14959,3754.1699999999996,25.1
+Bagmati,Kavrepalanchok,Roshi Rural Municipality,6075,23790,5662.04,23.8
+Bagmati,Kavrepalanchok,Mahabharat Rural Municipality,3174,16079,7563.69,47.04
+Bagmati,Kavrepalanchok,Khanikhola Rural Municipality,2398,12201,4387.59,35.96
+Bagmati,Ramechhap,Umakunda Rural Municipality,4113,16590,4617.84,27.84
+Bagmati,Ramechhap,Gokulganga Rural Municipality,4683,17798,4166.56,23.41
+Bagmati,Ramechhap,Likhu Tamakoshi Rural Municipality,5296,18325,2900.77,15.83
+Bagmati,Ramechhap,Ramechhap Urban Municipality,6627,24971,5939.75,23.79
+Bagmati,Ramechhap,Manthali  Urban Municipality,10991,39695,14365.109999999999,36.19
+Bagmati,Ramechhap,Khandadevi Rural Municipality,5500,19311,3332.4700000000003,17.26
+Bagmati,Ramechhap,Doramba Rural Municipality,5062,17686,6723.51,38.02
+Bagmati,Ramechhap,Sunapati Rural Municipality,4193,14658,4091.5499999999997,27.91
+Bagmati,Sindhuli,Dudhouli Urban Municipality,16110,70207,42332.53,60.3
+Bagmati,Sindhuli,Phikkal Rural Municipality,3436,15910,4674.96,29.38
+Bagmati,Sindhuli,Tinpatan Rural Municipality,7918,34889,8503.51,24.37
+Bagmati,Sindhuli,Golanjor Rural Municipality,4527,18737,5258.029999999999,28.06
+Bagmati,Sindhuli,Kamalamai Urban Municipality,18135,71016,15044.199999999999,21.18
+Bagmati,Sindhuli,Sunkoshi Rural Municipality,4987,18375,3747.29,20.39
+Bagmati,Sindhuli,Ghyanglekha Rural Municipality,2868,12652,5017.4,39.66
+Bagmati,Sindhuli,Marin Rural Municipality,6044,28808,15424.250000000002,53.54
+Bagmati,Sindhuli,Hariharpurgaghi Rural Municipality,5292,26505,13045.26,49.22
+Bagmati,Makwanpur,Indrasarowar Rural Municipality,3403,13534,5743.83,42.44
+Bagmati,Makwanpur,Thaha Urban Municipality,9749,38870,9620.140000000001,24.75
+Bagmati,Makwanpur,Kailash Rural Municipality,4391,21856,8843.28,40.46
+Bagmati,Makwanpur,Raksirang Rural Municipality,5044,25996,17062.95,65.64
+Bagmati,Makwanpur,Manahari Rural Municipality,10724,47353,12456.63,26.31
+Bagmati,Makwanpur,Hetauda Sub-Metropolitian City,46565,193575,14909.940000000002,7.7
+Bagmati,Makwanpur,Bhimphedi Rural Municipality,5085,21516,5380.74,25.01
+Bagmati,Makwanpur,Makawanpurgadhi Rural Municipality,5285,24461,7442.3099999999995,30.43
+Bagmati,Makwanpur,Bakaiya Rural Municipality,8913,40907,12352.45,30.2
+Bagmati,Makwanpur,Bagmati Rural Municipality,6460,30425,14572.36,47.9
+Bagmati,Chitwan,Rapti Urban Municipality,15214,66616,17077.46,25.64
+Bagmati,Chitwan,Kalika Urban Municipality,12258,52164,11075.98,21.23
+Bagmati,Chitwan,Ichchha Kamana Rural Municipality,6185,27643,10533.91,38.11
+Bagmati,Chitwan,Bharatpur Metropolitian City,96591,369268,22377.55,6.06
+Bagmati,Chitwan,Ratnanagar Urban Municipality,22402,89904,6700.61,7.45
+Bagmati,Chitwan,Khairahani Urban Municipality,16395,67385,8349.2,12.39
+Bagmati,Chitwan,Madi Urban Municipality,10120,38295,13854.37,36.18
+Gandaki,Gorkha,Chumanubri Rural Municipality,2068,5932,710.48,11.98
+Gandaki,Gorkha,Ajirkot Rural Municipality,3622,12832,1401.66,10.92
+Gandaki,Gorkha,Barpak Sulikot Rural Municipality,6283,22636,3262.63,14.41
+Gandaki,Gorkha,Dharche Rural Municipality,3808,14263,2284.42,16.02
+Gandaki,Gorkha,Aarughat Rural Municipality,6176,21572,1635.88,7.58
+Gandaki,Gorkha,Bhimsenthapa Rural Municipality,5239,16986,2113.29,12.44
+Gandaki,Gorkha,Siranchowk Rural Municipality,5958,19719,1665.9099999999999,8.45
+Gandaki,Gorkha,Palungtar Urban Municipality,11072,37409,6774.150000000001,18.11
+Gandaki,Gorkha,Gorkha Urban Municipality,14988,52468,6308.54,12.02
+Gandaki,Gorkha,Shahid Lakhan Rural Municipality,6856,23076,637.66,2.76
+Gandaki,Gorkha,Gandaki Rural Municipality,5659,21394,4709.129999999999,22.01
+Gandaki,Manang,Narpa Bhumi Rural Municipality,126,396,22.18,5.6
+Gandaki,Manang,Manang Ngisyang Rural Municipality,561,1595,97.52000000000001,6.11
+Gandaki,Manang,Chame Rural Municipality,389,1276,54.199999999999996,4.25
+Gandaki,Manang,Nason Rural Municipality,471,1671,69.4,4.15
+Gandaki,Mustang,Lo Ghekar Damodarkunda Rural Municipality,436,1292,51.56,3.99
+Gandaki,Mustang,Gharpajhong Rural Municipality,1127,3712,43.919999999999995,1.18
+Gandaki,Mustang,Varagung Muktichhetra Rural Municipality,723,2036,98.65,4.85
+Gandaki,Mustang,Lomanthang Rural Municipality,488,1430,91.36,6.39
+Gandaki,Mustang,Thasang Rural Municipality,832,2856,206.38,7.23
+Gandaki,Myagdi,Annapurna Rural Municipality,3600,12323,924.2,7.5
+Gandaki,Myagdi,Raghuganga Rural Municipality,4153,14114,1180.5600000000002,8.36
+Gandaki,Myagdi,Dhawalagiri Rural Municipality,3176,12616,2414.64,19.14
+Gandaki,Myagdi,Malika Rural Municipality,4590,18332,3122.86,17.04
+Gandaki,Myagdi,Mangala Rural Municipality,3911,14688,1413.7499999999998,9.63
+Gandaki,Myagdi,Beni Urban Municipality,9336,32697,6009.340000000001,18.38
+Gandaki,Kaski,Madi Rural Municipality,4094,16142,3492.1,21.63
+Gandaki,Kaski,Machhapuchchhre Rural Municipality,6151,22898,2035.2599999999998,8.89
+Gandaki,Kaski,Annapurna Rural Municipality,6049,22099,1736.92,7.86
+Gandaki,Kaski,Pokhara Metropolitian City,140459,513504,24283.35,4.73
+Gandaki,Kaski,Rupa Rural Municipality,3663,14891,1439.7600000000002,9.67
+Gandaki,Lamjung,Dordi Rural Municipality,4524,16050,1295.4799999999998,8.07
+Gandaki,Lamjung,Marshyangdi Rural Municipality,4550,17080,1631.8200000000002,9.55
+Gandaki,Lamjung,Kwhola Sothar Rural Municipality,2276,7960,1274.89,16.02
+Gandaki,Lamjung,Madhya Nepal Urban Municipality,6427,21971,3810.2,17.34
+Gandaki,Lamjung,Bensi Shahar Urban Municipality,11038,38232,3426.9,8.96
+Gandaki,Lamjung,Sundarbazar Urban Municipality,7829,27043,2049.75,7.58
+Gandaki,Lamjung,Rainas Urban Municipality,4961,17402,2828.3300000000004,16.25
+Gandaki,Lamjung,Dudhapokhari Rural Municipality,2469,8592,988.7400000000001,11.51
+Gandaki,Tanahun,Bhanu Urban Municipality,12705,42794,7252.1900000000005,16.95
+Gandaki,Tanahun,Byas Urban Municipality,22585,78939,7178.8099999999995,9.09
+Gandaki,Tanahun,Myagde Rural Municipality,6515,23578,2030.92,8.61
+Gandaki,Tanahun,Shuklagandaki Urban Municipality,15272,55620,5780.5599999999995,10.39
+Gandaki,Tanahun,Bhimad Urban Municipality,7970,29248,4524.37,15.47
+Gandaki,Tanahun,Ghiring Rural Municipality,3783,14334,2552.89,17.81
+Gandaki,Tanahun,Rhishing Rural Municipality,4669,17918,1056.46,5.9
+Gandaki,Tanahun,Devghat Rural Municipality,3670,14584,1937.5000000000002,13.29
+Gandaki,Tanahun,Bandipur Rural Municipality,5208,18532,773.1600000000001,4.17
+Gandaki,Tanahun,Aanbu Khaireni Rural Municipality,6136,22252,1024.71,4.61
+Gandaki,Nawalparasi East,Gaidakot Urban Municipality,20191,79349,8629.38,10.88
+Gandaki,Nawalparasi East,Bulingtar Rural Municipality,3402,14637,2649.6800000000003,18.1
+Gandaki,Nawalparasi East,Baudikali Rural Municipality,2913,11338,2086.6800000000003,18.4
+Gandaki,Nawalparasi East,Hupsekot Rural Municipality,6179,26583,2984.2,11.23
+Gandaki,Nawalparasi East,Devchuli Urban Municipality,14493,58003,11134.91,19.2
+Gandaki,Nawalparasi East,Kawasoti Urban Municipality,22166,86821,12386.39,14.27
+Gandaki,Nawalparasi East,Madhya Bindu Urban Municipality,15430,61091,26064.430000000004,42.66
+Gandaki,Nawalparasi East,Binayi Tribeni Rural Municipality,9076,38370,2763.3,7.2
+Gandaki,Syangja,Putalibazar Urban Municipality,11881,41743,5625.45,13.48
+Gandaki,Syangja,Phedikhola Rural Municipality,3165,10899,500.19000000000005,4.59
+Gandaki,Syangja,Aandhikhola Rural Municipality,3992,13094,624.6600000000001,4.77
+Gandaki,Syangja,Arjun Choupari Rural Municipality,3808,14045,905.7600000000001,6.45
+Gandaki,Syangja,Bhirkot Urban Municipality,6171,22645,4014.61,17.73
+Gandaki,Syangja,Biruwa Rural Municipality,3954,14001,1966.5700000000002,14.05
+Gandaki,Syangja,Harinas Rural Municipality,3582,13191,1609.5399999999997,12.2
+Gandaki,Syangja,Chapakot Urban Municipality,6251,22969,4693.94,20.44
+Gandaki,Syangja,Walling Urban Municipality,13424,50488,8543.7,16.92
+Gandaki,Syangja,Galyang Urban Municipality,7933,31034,3650.31,11.76
+Gandaki,Syangja,Kaligandaki Rural Municipality,4762,17955,3428.32,19.09
+Gandaki,Parbat,Modi Rural Municipality,5404,18794,1081.38,5.75
+Gandaki,Parbat,Jaljala Rural Municipality,5961,21119,1232.0400000000002,5.83
+Gandaki,Parbat,Kushma Urban Municipality,10962,38101,4311.7,11.32
+Gandaki,Parbat,Phalebas Urban Municipality,5737,20468,3419.7099999999996,16.71
+Gandaki,Parbat,Mahashila Rural Municipality,2057,8116,1067.12,13.15
+Gandaki,Parbat,Bihadi Rural Municipality,2723,10828,1325.7,12.24
+Gandaki,Parbat,Paiyu Rural Municipality,3268,12725,1483.58,11.66
+Gandaki,Baglung,Baglung Urban Municipality,15924,56102,4288.530000000001,7.64
+Gandaki,Baglung,Kathekhola Rural Municipality,5892,22526,3679.0499999999997,16.33
+Gandaki,Baglung,Tarakhola Rural Municipality,2337,10120,1056.33,10.44
+Gandaki,Baglung,Tamankhola Rural Municipality,2611,9982,1459.31,14.62
+Gandaki,Baglung,Dhorpatan Urban Municipality,7485,30068,7447.83,24.77
+Gandaki,Baglung,Nisikhola Rural Municipality,5635,23119,5408.45,23.39
+Gandaki,Baglung,Badigad Rural Municipality,6745,28839,5396.67,18.71
+Gandaki,Baglung,Galkot Urban Municipality,7714,30588,7113.490000000001,23.26
+Gandaki,Baglung,Bareng Rural Municipality,2925,11158,1041.3200000000002,9.33
+Gandaki,Baglung,Jaimuni Urban Municipality,6828,24628,7011.12,28.47
+Lumbini,Rukum East,Putha Uttanganga Rural Municipality,4368,18308,7542.92,41.2
+Lumbini,Rukum East,Sisne Rural Municipality,4299,18534,5398.610000000001,29.13
+Lumbini,Rukum East,Bhoome Rural Municipality,4211,19829,5839.5199999999995,29.45
+Lumbini,Rolpa,Sunchhahari Rural Municipality,3586,17241,7491.55,43.45
+Lumbini,Rolpa,Thawang Rural Municipality,2551,10851,3827.38,35.27
+Lumbini,Rolpa,Pariwartan Rural Municipality,4682,21671,7170.259999999998,33.09
+Lumbini,Rolpa,Gangadev Rural Municipality,4433,21503,9299.77,43.25
+Lumbini,Rolpa,Madi Rural Municipality,4133,18056,5467.299999999999,30.28
+Lumbini,Rolpa,Tribeni Rural Municipality,5357,23412,7667.920000000001,32.75
+Lumbini,Rolpa,Rolpa Urban Municipality,8745,35376,17234.38,48.72
+Lumbini,Rolpa,Runtigadhi Rural Municipality,6223,28285,12017.19,42.49
+Lumbini,Rolpa,Sunil Smriti Rural Municipality,7009,30617,11731.199999999999,38.32
+Lumbini,Rolpa,Lungri Rural Municipality,5485,26320,10200.91,38.76
+Lumbini,Pyuthan,Gaumukhi Rural Municipality,5578,25980,11147.7,42.91
+Lumbini,Pyuthan,Naubahini Rural Municipality,7131,32677,9679.94,29.62
+Lumbini,Pyuthan,Jhimaruk Rural Municipality,6533,26127,8938.73,34.21
+Lumbini,Pyuthan,Pyuthan Urban Municipality,11234,42128,16410.83,38.95
+Lumbini,Pyuthan,Sworgadwari Urban Municipality,8218,32037,19511.86,60.9
+Lumbini,Pyuthan,Mandavi Rural Municipality,3794,15863,5436.62,34.27
+Lumbini,Pyuthan,Mallarani Rural Municipality,4137,15640,3784.3,24.2
+Lumbini,Pyuthan,Aairawati Rural Municipality,5112,20428,5766.36,28.23
+Lumbini,Pyuthan,Sarumarani Rural Municipality,4453,19783,6702.88,33.88
+Lumbini,Gulmi,Kali Gandaki Rural Municipality,3735,15041,3081.25,20.49
+Lumbini,Gulmi,Satyawoti Rural Municipality,5167,19470,2866.0800000000004,14.72
+Lumbini,Gulmi,Chandrakot Rural Municipality,5029,18662,2612.2000000000003,14.0
+Lumbini,Gulmi,Musikot Urban Municipality,7099,28454,10294.64,36.18
+Lumbini,Gulmi,Isma Rural Municipality,5009,18529,5804.38,31.33
+Lumbini,Gulmi,Malika Rural Municipality,5241,20075,4961.13,24.71
+Lumbini,Gulmi,Madane Rural Municipality,5253,20022,4609.22,23.02
+Lumbini,Gulmi,Dhurkot Rural Municipality,5380,18811,3826.42,20.34
+Lumbini,Gulmi,Resunga Urban Municipality,9014,31549,7621.959999999999,24.16
+Lumbini,Gulmi,Gulmi Durbar Rural Municipality,5253,19296,3820.96,19.8
+Lumbini,Gulmi,Chhatrakot Rural Municipality,5306,19354,2157.43,11.15
+Lumbini,Gulmi,Ruruchhetra Rural Municipality,4607,16597,2462.5200000000004,14.84
+Lumbini,Arghakhanchi,Chhatradev Rural Municipality,6228,21611,2407.9500000000003,11.14
+Lumbini,Arghakhanchi,Malarani Rural Municipality,6780,24150,4259.75,17.64
+Lumbini,Arghakhanchi,Bhumikasthan Urban Municipality,7760,28192,7995.1,28.36
+Lumbini,Arghakhanchi,Sandhikharka Urban Municipality,12069,42491,11605.73,27.31
+Lumbini,Arghakhanchi,Panini Rural Municipality,6161,22291,5002.929999999999,22.44
+Lumbini,Arghakhanchi,Shitaganga Urban Municipality,9450,37691,14123.400000000001,37.47
+Lumbini,Palpa,Rampur Urban Municipality,11362,40882,7377.87,18.05
+Lumbini,Palpa,Purbakhola Rural Municipality,4120,16051,3331.87,20.76
+Lumbini,Palpa,Rambha Rural Municipality,4687,17153,2279.8799999999997,13.29
+Lumbini,Palpa,Baganaskali Rural Municipality,5115,18497,2065.0299999999997,11.16
+Lumbini,Palpa,Tansen Urban Municipality,14782,50792,6811.61,13.41
+Lumbini,Palpa,Ribdikot Rural Municipality,4401,15472,2689.32,17.38
+Lumbini,Palpa,Rainadevi Chhahara Rural Municipality,6329,23147,3916.25,16.92
+Lumbini,Palpa,Tinau Rural Municipality,4201,17777,5280.52,29.7
+Lumbini,Palpa,Mathagadhi Rural Municipality,5823,24053,4654.4,19.35
+Lumbini,Palpa,Nisdi Rural Municipality,4165,18120,4025.77,22.22
+Lumbini,Nawalparasi West,Bardaghat Urban Municipality,18501,76703,15957.44,20.8
+Lumbini,Nawalparasi West,Sunawal Urban Municipality,17417,72081,12186.090000000002,16.91
+Lumbini,Nawalparasi West,Ramgram Urban Municipality,13137,64017,15061.689999999999,23.53
+Lumbini,Nawalparasi West,Palhinandan Rural Municipality,7180,38186,7298.039999999999,19.11
+Lumbini,Nawalparasi West,Sarawal Rural Municipality,8745,42207,5503.6,13.04
+Lumbini,Nawalparasi West,Pratapapur Rural Municipality,9702,49897,10250.43,20.54
+Lumbini,Nawalparasi West,Susta Rural Municipality,8026,40655,10273.48,25.27
+Lumbini,Rupandehi,Devdaha Urban Municipality,17300,72457,9639.42,13.3
+Lumbini,Rupandehi,Butwal Sub-Metropolitian City,50564,194333,8153.8099999999995,4.2
+Lumbini,Rupandehi,Sainamaina Urban Municipality,19445,78393,6923.459999999999,8.83
+Lumbini,Rupandehi,Kanchan Rural Municipality,10439,42526,5205.679999999999,12.24
+Lumbini,Rupandehi,Gaidahawa Rural Municipality,9947,56149,14590.23,25.98
+Lumbini,Rupandehi,Suddhodhan Rural Municipality,8675,41902,3818.9500000000003,9.11
+Lumbini,Rupandehi,Siyari Rural Municipality,9019,44985,6138.71,13.65
+Lumbini,Rupandehi,Tilottama Urban Municipality,35991,149479,5917.3,3.96
+Lumbini,Rupandehi,Om Satiya Rural Municipality,8082,41141,5482.33,13.33
+Lumbini,Rupandehi,Rohini Rural Municipality,7526,43327,11802.19,27.24
+Lumbini,Rupandehi,Siddharthanagar Urban Municipality,15871,74436,5316.88,7.14
+Lumbini,Rupandehi,Mayadevi Rural Municipality,9990,56170,14432.07,25.69
+Lumbini,Rupandehi,Lumbini Sanskritik Urban Municipality,13621,87383,43931.689999999995,50.27
+Lumbini,Rupandehi,Kotahimai Rural Municipality,7535,45975,19940.239999999998,43.37
+Lumbini,Rupandehi,Sammarimai Rural Municipality,7240,43039,14834.99,34.47
+Lumbini,Rupandehi,Marchawari Rural Municipality,6921,40880,19501.27,47.7
+Lumbini,Kapilvastu,Banganga Urban Municipality,23325,96714,14282.06,14.77
+Lumbini,Kapilvastu,Buddhabhumi Urban Municipality,15379,76507,35052.85,45.82
+Lumbini,Kapilvastu,Shivaraj Urban Municipality,16241,84810,38587.380000000005,45.5
+Lumbini,Kapilvastu,Bijayanagar Rural Municipality,7059,43291,23839.82,55.07
+Lumbini,Kapilvastu,Krishnanagar Urban Municipality,10670,70111,45031.29000000001,64.23
+Lumbini,Kapilvastu,Maharajganj Urban Municipality,9820,64645,40904.24,63.28
+Lumbini,Kapilvastu,Kapilbastu Urban Municipality,15381,88871,36824.36,41.44
+Lumbini,Kapilvastu,Yasodhara Rural Municipality,6999,44900,16380.78,36.48
+Lumbini,Kapilvastu,Mayadevi Rural Municipality,8443,55972,20849.02,37.25
+Lumbini,Kapilvastu,Shuddhodhan Rural Municipality,8543,52861,23145.940000000002,43.79
+Lumbini,Dang,Bangalachuli Rural Municipality,5138,22372,9301.69,41.58
+Lumbini,Dang,Ghorahi Sub-Metropolitian City,49759,200527,47806.65,23.84
+Lumbini,Dang,Tulsipur Sub-Metropolitian City,46013,179732,34092.85999999999,18.97
+Lumbini,Dang,Shantinagar Rural Municipality,6919,27641,7529.53,27.24
+Lumbini,Dang,Babai Rural Municipality,7527,30968,6816.78,22.01
+Lumbini,Dang,Dangisharan Rural Municipality,5825,23668,3475.68,14.69
+Lumbini,Dang,Lamahi Urban Municipality,13458,59050,10876.839999999998,18.42
+Lumbini,Dang,Rapti Rural Municipality,11825,52115,7837.07,15.04
+Lumbini,Dang,Gadhawa Rural Municipality,9964,45898,10165.24,22.15
+Lumbini,Dang,Rajpur Rural Municipality,5828,28343,9873.49,34.84
+Lumbini,Banke,Rapti Sonari Rural Municipality,14945,66439,20572.09,30.96
+Lumbini,Banke,Kohalpur Urban Municipality,24182,101666,16101.789999999999,15.84
+Lumbini,Banke,Baijanath Rural Municipality,16469,69472,10507.97,15.13
+Lumbini,Banke,Khajura Rural Municipality,13706,62789,11545.449999999999,18.39
+Lumbini,Banke,Janaki Rural Municipality,8826,46141,8150.77,17.66
+Lumbini,Banke,Nepalganj Sub-Metropolitian City,34563,164442,49087.39,29.85
+Lumbini,Banke,Duduwa Rural Municipality,8051,43135,13756.54,31.89
+Lumbini,Banke,Narainapur Rural Municipality,8487,43199,21742.62,50.33
+Lumbini,Bardiya,Bansgadhi Urban Municipality,15091,63252,28716.159999999996,45.4
+Lumbini,Bardiya,Barbardiya Urban Municipality,16897,72533,30153.820000000003,41.57
+Lumbini,Bardiya,Thakurbaba Urban Municipality,11469,49420,18013.43,36.45
+Lumbini,Bardiya,Geruwa Rural Municipality,7762,33514,6208.23,18.52
+Lumbini,Bardiya,Rajapur Urban Municipality,13659,60831,25484.899999999998,41.89
+Lumbini,Bardiya,Madhuwan Urban Municipality,12444,50739,18001.500000000004,35.48
+Lumbini,Bardiya,Gulariya Urban Municipality,16001,74503,42935.740000000005,57.63
+Lumbini,Bardiya,Badhaiyatal Rural Municipality,12961,52818,8378.69,15.86
+Karnali,Dolpa,Dolpo Buddha Rural Municipality,543,2420,232.82,9.62
+Karnali,Dolpa,Shey Phoksundo Rural Municipality,861,3635,341.26,9.39
+Karnali,Dolpa,Jagadulla Rural Municipality,601,2575,642.66,24.96
+Karnali,Dolpa,Mudkechula Rural Municipality,1190,5803,1872.8500000000004,32.27
+Karnali,Dolpa,Tripurasundari Urban Municipality,2622,12233,2895.2200000000003,23.67
+Karnali,Dolpa,Thulibheri Urban Municipality,2327,9861,1131.1599999999999,11.47
+Karnali,Dolpa,Kaike Rural Municipality,916,3965,1114.98,28.12
+Karnali,Dolpa,Chharka Tangsong Rural Municipality,320,1672,235.9,14.11
+Karnali,Mugu,Mugumakarmarog Rural Municipality,1372,6222,1966.4299999999998,31.6
+Karnali,Mugu,Chhayanath Rara Urban Municipality,4952,24527,7105.98,28.97
+Karnali,Mugu,Soru Rural Municipality,2581,14277,10330.48,72.36
+Karnali,Mugu,Khatyad Rural Municipality,3525,18832,8416.71,44.69
+Karnali,Humla,Chankheli Rural Municipality,1193,6579,2234.54,33.96
+Karnali,Humla,Kharpunath Rural Municipality,1437,6736,2997.1899999999996,44.5
+Karnali,Humla,Simkot Rural Municipality,2882,11935,1707.37,14.31
+Karnali,Humla,Namkha Rural Municipality,849,3589,513.0600000000001,14.3
+Karnali,Humla,Sarkegad Rural Municipality,2204,10685,6544.85,61.25
+Karnali,Humla,Adanchuli Rural Municipality,1480,8265,5022.9800000000005,60.77
+Karnali,Humla,Tanjakot Rural Municipality,1157,6090,2786.1800000000003,45.75
+Karnali,Jumla,Patarasi Rural Municipality,3341,16813,3614.6800000000003,21.5
+Karnali,Jumla,Kanaka Sundari Rural Municipality,2753,13624,3910.4900000000002,28.7
+Karnali,Jumla,Sinja Rural Municipality,2331,12436,2772.4,22.29
+Karnali,Jumla,Chandannath Urban Municipality,5367,21036,1697.64,8.07
+Karnali,Jumla,Guthichaur Rural Municipality,2442,10918,1986.63,18.2
+Karnali,Jumla,Tatopani Rural Municipality,3318,15575,2819.62,18.1
+Karnali,Jumla,Tila Rural Municipality,2667,14539,5181.68,35.64
+Karnali,Jumla,Hima Rural Municipality,2176,12191,5835.719999999999,47.87
+Karnali,Kalikot,Palata Rural Municipality,2834,17346,10583.460000000001,61.01
+Karnali,Kalikot,Pachal Jharana Rural Municipality,2398,13687,5478.75,40.03
+Karnali,Kalikot,Raskot Urban Municipality,3194,17425,7993.170000000001,45.87
+Karnali,Kalikot,Sanni Tribeni Rural Municipality,2422,13491,5519.04,40.91
+Karnali,Kalikot,Naraharinath Rural Municipality,4290,22458,9913.539999999999,44.14
+Karnali,Kalikot,Khandachakra Urban Municipality,4101,22274,7316.650000000001,32.85
+Karnali,Kalikot,Tilagupha Urban Municipality,3154,16197,6049.3099999999995,37.35
+Karnali,Kalikot,Mahawai Rural Municipality,1615,8177,2582.86,31.59
+Karnali,Kalikot,Shuva Kalika Rural Municipality,2762,13773,6215.51,45.13
+Karnali,Dailekh,Naumule Rural Municipality,4223,19687,4608.57,23.41
+Karnali,Dailekh,Mahabu Rural Municipality,3968,18059,4469.2,24.75
+Karnali,Dailekh,Bhairabi Rural Municipality,4268,18766,6754.69,35.99
+Karnali,Dailekh,Thantikandh Rural Municipality,3840,18301,7141.44,39.02
+Karnali,Dailekh,Aathbis Urban Municipality,6133,31091,15809.419999999998,50.85
+Karnali,Dailekh,Chamunda Bindrasaini Urban Municipality,5113,26559,10847.449999999999,40.84
+Karnali,Dailekh,Dullu Urban Municipality,9051,39134,20979.29,53.61
+Karnali,Dailekh,Narayan Urban Municipality,6504,26111,4972.1900000000005,19.04
+Karnali,Dailekh,Bhagawatimai Rural Municipality,3550,18206,5833.7300000000005,32.04
+Karnali,Dailekh,Dungeshwor Rural Municipality,3399,14533,2240.71,15.42
+Karnali,Dailekh,Gurans Rural Municipality,4540,21177,5536.099999999999,26.14
+Karnali,Jajarkot,Barekot Rural Municipality,3887,22005,9132.800000000001,41.5
+Karnali,Jajarkot,Kushe Rural Municipality,4401,23058,5398.52,23.41
+Karnali,Jajarkot,Junichande Rural Municipality,4296,23771,18515.329999999998,77.89
+Karnali,Jajarkot,Chhedagad Urban Municipality,7197,37877,12747.06,33.65
+Karnali,Jajarkot,Shivalaya Rural Municipality,2804,14772,5520.47,37.37
+Karnali,Jajarkot,Bheri Malika Urban Municipality,8873,37890,9569.779999999999,25.26
+Karnali,Jajarkot,Nalgad Urban Municipality,5992,28922,10017.35,34.64
+Karnali,Rukum West,Aathabisakot Urban Municipality,7553,35917,12811.130000000001,35.67
+Karnali,Rukum West,Sanibheri Rural Municipality,5291,24756,5295.29,21.39
+Karnali,Rukum West,Banphikot Rural Municipality,4607,21033,4082.4900000000002,19.41
+Karnali,Rukum West,Musikot Urban Municipality,8691,34265,6340.38,18.5
+Karnali,Rukum West,Tribeni Rural Municipality,4308,20525,4851.57,23.64
+Karnali,Rukum West,Chaurjahari Urban Municipality,6836,28953,6140.56,21.21
+Karnali,Salyan,Darma Rural Municipality,4264,20139,4172.9,20.72
+Karnali,Salyan,Kumakh Rural Municipality,5491,24859,6665.679999999999,26.81
+Karnali,Salyan,Banagad Kupinde Urban Municipality,7427,32937,11842.03,35.95
+Karnali,Salyan,Siddha Kumakh Rural Municipality,2898,13127,3345.6400000000003,25.49
+Karnali,Salyan,Bagachour Urban Municipality,7498,34021,9225.47,27.12
+Karnali,Salyan,Chhatreshwori Rural Municipality,5139,21242,3903.8900000000003,18.38
+Karnali,Salyan,Sharada Urban Municipality,8895,34659,6842.89,19.74
+Karnali,Salyan,Kalimati Rural Municipality,4972,22206,5270.16,23.73
+Karnali,Salyan,Tribeni Rural Municipality,4110,16664,2734.07,16.41
+Karnali,Salyan,Kapurkot Rural Municipality,3974,17526,3717.01,21.21
+Karnali,Surkhet,Simta Rural Municipality,6062,24083,3538.2999999999997,14.69
+Karnali,Surkhet,Chingad Rural Municipality,3296,15599,4794.969999999999,30.74
+Karnali,Surkhet,Lekabeshi Urban Municipality,7441,31710,4984.76,15.72
+Karnali,Surkhet,Gurbhakot Urban Municipality,11796,48212,10188.279999999999,21.13
+Karnali,Surkhet,Bheriganga Urban Municipality,11538,48199,8772.880000000001,18.2
+Karnali,Surkhet,Birendranagar Urban Municipality,38363,153822,12010.37,7.81
+Karnali,Surkhet,Barahatal Rural Municipality,6169,25943,5081.7,19.59
+Karnali,Surkhet,Panchapuri Urban Municipality,7803,35839,9703.5,27.08
+Karnali,Surkhet,Chaukune Rural Municipality,5336,26950,8648.340000000002,32.09
+Sudurpaschim,Bajura,Himali Rural Municipality,1998,10309,5404.45,52.42
+Sudurpaschim,Bajura,Gaumul Rural Municipality,1716,8913,4362.07,48.94
+Sudurpaschim,Bajura,Budhinanda Urban Municipality,4150,20072,10877.61,54.19
+Sudurpaschim,Bajura,Swamikartik Khapar Rural Municipality,2362,12576,6623.03,52.66
+Sudurpaschim,Bajura,Jagannath Rural Municipality,1939,10158,5679.86,55.92
+Sudurpaschim,Bajura,Badimalika Urban Municipality,4046,18414,9132.27,49.59
+Sudurpaschim,Bajura,Khaptad Chhededaha Rural Municipality,3574,19307,9897.63,51.26
+Sudurpaschim,Bajura,Budhiganga Urban Municipality,4554,20185,12267.939999999999,60.78
+Sudurpaschim,Bajura,Tribeni Urban Municipality,3702,17798,11599.26,65.17
+Sudurpaschim,Bajhang,Saipal Rural Municipality,447,2625,1461.38,55.67
+Sudurpaschim,Bajhang,Bungal Urban Municipality,6372,33812,21618.670000000002,63.94
+Sudurpaschim,Bajhang,Surma Rural Municipality,1823,11082,5714.52,51.57
+Sudurpaschim,Bajhang,Talkot Rural Municipality,2244,11719,6129.89,52.31
+Sudurpaschim,Bajhang,Masta Rural Municipality,2545,13265,7317.4,55.16
+Sudurpaschim,Bajhang,Jayaprithbi Urban Municipality,5002,21933,8346.78,38.06
+Sudurpaschim,Bajhang,Chhabis Pathibhara Rural Municipality,3070,14474,5542.68,38.29
+Sudurpaschim,Bajhang,Durgathali Rural Municipality,2592,11318,5005.820000000001,44.23
+Sudurpaschim,Bajhang,Kedarsyun Rural Municipality,4296,21312,8603.199999999999,40.37
+Sudurpaschim,Bajhang,Bitthadchir Rural Municipality,3116,17812,8882.99,49.87
+Sudurpaschim,Bajhang,Thalara Rural Municipality,3415,15954,7659.139999999999,48.01
+Sudurpaschim,Bajhang,Khaptad Chhanna Rural Municipality,3102,13419,5129.18,38.22
+Sudurpaschim,Darchula,Byas Rural Municipality,2143,9668,3772.2799999999997,39.02
+Sudurpaschim,Darchula,Duhun Rural Municipality,2195,9841,4116.54,41.83
+Sudurpaschim,Darchula,Mahakali Urban Municipality,5982,24081,7137.22,29.64
+Sudurpaschim,Darchula,Naugad  Rural Municipality,2975,15528,7305.4,47.05
+Sudurpaschim,Darchula,Apihimal Rural Municipality,1355,6798,2825.35,41.56
+Sudurpaschim,Darchula,Marma Rural Municipality,3025,15124,6944.0,45.91
+Sudurpaschim,Darchula,Shailyashikhar Urban Municipality,4501,21807,10523.650000000001,48.26
+Sudurpaschim,Darchula,Malikarjun Rural Municipality,3174,15635,5038.920000000001,32.23
+Sudurpaschim,Darchula,Lekam Rural Municipality,3029,13741,4065.6600000000003,29.59
+Sudurpaschim,Baitadi,Dilasaini Rural Municipality,4509,22966,8259.24,35.96
+Sudurpaschim,Baitadi,Dogada Kedar Rural Municipality,4672,23104,8895.5,38.5
+Sudurpaschim,Baitadi,Puchaundi Urban Municipality,7145,38281,24091.91,62.93
+Sudurpaschim,Baitadi,Surnaya Rural Municipality,3781,17943,7468.04,41.62
+Sudurpaschim,Baitadi,Dasharathchand Urban Municipality,7198,31567,11815.99,37.43
+Sudurpaschim,Baitadi,Pancheshwor Rural Municipality,3574,17796,10557.240000000002,59.32
+Sudurpaschim,Baitadi,Shivanath Rural Municipality,3434,18064,11573.48,64.07
+Sudurpaschim,Baitadi,Melauli Urban Municipality,4536,20658,11524.89,55.79
+Sudurpaschim,Baitadi,Patan Urban Municipality,6442,29230,11998.01,41.05
+Sudurpaschim,Baitadi,Sigas Rural Municipality,4114,21814,14587.380000000001,66.87
+Sudurpaschim,Dadeldhura,Nawadurga Rural Municipality,4318,18672,7852.14,42.05
+Sudurpaschim,Dadeldhura,Amargadhi Urban Municipality,6182,24149,6429.67,26.62
+Sudurpaschim,Dadeldhura,Ajayameru Rural Municipality,3453,15161,6216.89,41.01
+Sudurpaschim,Dadeldhura,Bhageshwor Rural Municipality,2794,13132,6217.38,47.35
+Sudurpaschim,Dadeldhura,Parashuram Urban Municipality,7434,35590,20663.649999999998,58.06
+Sudurpaschim,Dadeldhura,Aalital Rural Municipality,3710,18112,6367.82,35.16
+Sudurpaschim,Dadeldhura,Ganyapdhura Rural Municipality,3281,13722,5234.13,38.14
+Sudurpaschim,Doti,Purbichouki Rural Municipality,5148,21494,10644.91,49.53
+Sudurpaschim,Doti,Sayal Rural Municipality,4207,20456,9647.79,47.16
+Sudurpaschim,Doti,Aadarsha Rural Municipality,5317,24495,13086.48,53.43
+Sudurpaschim,Doti,Shikhar Urban Municipality,7016,30399,19862.61,65.34
+Sudurpaschim,Doti,Dipayal Silgadhi Urban Municipality,8385,33968,15202.470000000001,44.76
+Sudurpaschim,Doti,K.I. Singh Rural Municipality,4680,20736,9973.820000000002,48.1
+Sudurpaschim,Doti,Bogatan Phudsil Rural Municipality,3162,15540,9731.7,62.62
+Sudurpaschim,Doti,Badi Kedar Rural Municipality,2905,14902,7059.4800000000005,47.37
+Sudurpaschim,Doti,Jorayal Rural Municipality,4320,19788,6019.9800000000005,30.42
+Sudurpaschim,Achham,Panchdebal Binayak Urban Municipality,5412,26088,15536.099999999999,59.55
+Sudurpaschim,Achham,Ramaroshan Rural Municipality,4832,23600,12025.03,50.95
+Sudurpaschim,Achham,Mellekh Rural Municipality,4721,22781,12118.04,53.19
+Sudurpaschim,Achham,Sanphebagar Urban Municipality,6311,25891,13799.83,53.3
+Sudurpaschim,Achham,Chaurpati Rural Municipality,4811,21681,13758.05,63.46
+Sudurpaschim,Achham,Mangalsen Urban Municipality,6221,26555,12530.91,47.19
+Sudurpaschim,Achham,Bannigadhi Jayagadh Rural Municipality,3134,13519,5990.339999999999,44.31
+Sudurpaschim,Achham,Kamal bazar Urban Municipality,4569,21032,14049.309999999998,66.8
+Sudurpaschim,Achham,Dhakari Rural Municipality,4305,21998,15524.75,70.57
+Sudurpaschim,Achham,Turmakhand Rural Municipality,5249,24574,12711.05,51.73
+Sudurpaschim,Kailali,Mohanyal Rural Municipality,4347,21082,8806.37,41.77
+Sudurpaschim,Kailali,Chure Rural Municipality,4239,21400,10251.029999999999,47.9
+Sudurpaschim,Kailali,Godawari Urban Municipality,21250,98746,21942.360000000004,22.22
+Sudurpaschim,Kailali,Gauriganga Urban Municipality,13781,64558,25398.82,39.34
+Sudurpaschim,Kailali,Ghodaghodi Urban Municipality,18383,86034,32130.930000000004,37.35
+Sudurpaschim,Kailali,Bardagoriya Rural Municipality,7940,37682,9854.789999999999,26.15
+Sudurpaschim,Kailali,Lamki Chuha Urban Municipality,20411,90969,31063.429999999997,34.15
+Sudurpaschim,Kailali,Janaki Rural Municipality,11041,49860,13888.04,27.85
+Sudurpaschim,Kailali,Joshipur Rural Municipality,7751,37187,8597.74,23.12
+Sudurpaschim,Kailali,Tikapur Urban Municipality,20930,89835,24934.899999999998,27.76
+Sudurpaschim,Kailali,Bhajani Urban Municipality,10845,53494,25611.03,47.88
+Sudurpaschim,Kailali,Kailari Rural Municipality,10174,49917,10808.67,21.65
+Sudurpaschim,Kailali,Dhangadhi Sub-Metropolitian City,44777,198787,34201.02999999999,17.2
+Sudurpaschim,Kanchanpur,Krishnapur Urban Municipality,15111,71500,24966.819999999996,34.92
+Sudurpaschim,Kanchanpur,Shuklaphanta Urban Municipality,12058,53969,18212.82,33.75
+Sudurpaschim,Kanchanpur,Bedkot Urban Municipality,12595,57680,14725.240000000002,25.53
+Sudurpaschim,Kanchanpur,Bhimdatta Urban Municipality,27570,122320,18468.97,15.1
+Sudurpaschim,Kanchanpur,Mahakali Urban Municipality,9610,42974,10909.49,25.39
+Sudurpaschim,Kanchanpur,Laljhadi Rural Municipality,4745,25037,7341.209999999999,29.32
+Sudurpaschim,Kanchanpur,Punarbas Urban Municipality,13625,61743,20543.23,33.27
+Sudurpaschim,Kanchanpur,Belouri Urban Municipality,11151,53910,16769.57,31.11
+Sudurpaschim,Kanchanpur,Beldandi Rural Municipality,4701,21888,4666.900000000001,21.32
